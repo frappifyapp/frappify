@@ -16,7 +16,7 @@ dependencies:
   shadcn_ui:
     git:
       url: https://github.com/nank1ro/flutter-shadcn-ui
-  shimmer: ^3.0.0
+  shimmer: ^4.0.0
   vector_graphics: any
 dev_dependencies:
   build_runner: ^2.5.3
